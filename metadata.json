@@ -1,0 +1,8 @@
+{
+  "name": "AI Personality Forge Pro",
+  "description": "An enterprise-grade AI agent development platform for designing, testing, and deploying sophisticated AI personalities with RAG, Tool Use, and Agentic Workflows.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
